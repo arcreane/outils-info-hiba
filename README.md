@@ -2,9 +2,9 @@
 
 
 
-Nom : Hugo  
+Nom : Hugo
 
-Groupe : T2  
+Groupe : T2
 
 
 
@@ -23,4 +23,22 @@ et de la programmation orientée objet.
 \- src/ : code source du projet
 
 \- docs/ : documentation du projet
+
+
+
+\## Architecture du projet
+
+
+
+Le projet suit une architecture orientée objet (OOP).
+
+
+
+\- `src/main.py` : point d’entrée de l’application
+
+\- `src/core/game.py` : logique principale du jeu
+
+\- `src/entities/player.py` : définition de l’entité Player
+
+\- `Makefile` : permet de lancer le projet facilement
 
