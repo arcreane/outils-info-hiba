@@ -37,3 +37,4 @@ def main():
         print("\n🤝 Match nul (personne n’est tombé à 0).")
 
 if __name__ == "__main__":
+    main()
