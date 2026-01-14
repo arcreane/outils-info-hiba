@@ -42,3 +42,25 @@ Le projet suit une architecture orientée objet (OOP).
 
 \- `Makefile` : permet de lancer le projet facilement
 
+
+## TP5 – Stabilisation
+
+### Fonctionnalités retenues (feature freeze)
+
+**Fonctionnalités obligatoires (implémentées)**
+- Lancement du jeu depuis la ligne de commande
+- Création d’un joueur avec des points de vie
+- Ajout du joueur dans une partie
+- Déroulement simple de la partie (perte de vie)
+- Fin de partie détectée (victoire ou défaite)
+- Tests unitaires fonctionnels (unittest)
+
+**Fonctionnalités bonus (non implémentées)**
+- Interface graphique
+- Plusieurs joueurs
+- Sauvegarde de partie
+
+**Fonctionnalités abandonnées**
+- Graphismes avancés
+- Multijoueur
+
